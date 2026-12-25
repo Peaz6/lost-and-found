@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+node_modules/
+dist/
+uploads/
+classroom/
+research/
+*.pdf
+*.docx
